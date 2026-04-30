@@ -1,21 +1,21 @@
 package com.personal.webscrape.service;
 
-import com.personal.webscrape.model.Movie;
-import com.personal.webscrape.repository.MovieDailyStatRepository;
-import com.personal.webscrape.repository.MovieRepositoryImpl;
-import lombok.AllArgsConstructor;
-import org.springframework.stereotype.Service;
+import com.personal.webscrape.dto.MovieAnalyticsSummaryDTO;
+import com.personal.webscrape.dto.MovieRankingDTO;
+import com.personal.webscrape.dto.MovieStatResponseDTO;
 
-import java.util.ArrayList;
+import java.time.LocalDate;
+import java.util.List;
 
-@Service
-@AllArgsConstructor
-public class MovieDailyStatService {
-    private final MovieDailyStatRepository movieDailyStatRepository;
-    private final MovieRepositoryImpl movieRepository;
+public interface MovieDailyStatService {
+    List<MovieStatResponseDTO> getMovieAnalytics();
 
-    private ArrayList<Movie> getAllMovies() {
-        return movieRepository.findAll();
-    }
+    List<MovieStatResponseDTO> getAnalyticsByRevenue();
+
+    List<MovieStatResponseDTO> getAnalyticsByTickets();
+
+    MovieAnalyticsSummaryDTO getSummary(LocalDate from, LocalDate to);
+
+    List<MovieRankingDTO> getRankings(String metric, LocalDate from, LocalDate to, int limit);
 
 }

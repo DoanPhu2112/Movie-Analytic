@@ -1,0 +1,313 @@
+[
+  {
+    "id": "17418",
+    "name": "https://boxofficevietnam.com/movie/tai/||TÀI",
+    "SUM(earning)": "15932464553",
+    "SUM(tickets)": "177760",
+    "SUM(ss)": "3124",
+    "tmdb_poster": "/api/image?path=%2F8EsVJLdGGpBmGM7HyygfyOQ81WC.jpg",
+    "tmdb_director": "Mai Tài Phến",
+    "tmdb_duration": "101 phút",
+    "tmdb_country": "VN"
+  },
+  {
+    "id": "17292",
+    "name": "https://boxofficevietnam.com/movie/tho-oi/||Thỏ Ơi",
+    "SUM(earning)": "7336974919",
+    "SUM(tickets)": "81112",
+    "SUM(ss)": "1989",
+    "tmdb_poster": "/api/image?path=%2FrWXJZWweOoDjZXLQuKSsHw14GaO.jpg",
+    "tmdb_director": "Trấn Thành",
+    "tmdb_duration": "127 phút",
+    "tmdb_country": "VN"
+  },
+  {
+    "id": "17189",
+    "name": "https://boxofficevietnam.com/movie/cam-on-nguoi-da-thuc-cung-toi/||Cảm Ơn Người Đã Thức Cùng Tôi",
+    "SUM(earning)": "4109730226",
+    "SUM(tickets)": "47368",
+    "SUM(ss)": "1117",
+    "tmdb_poster": "/api/image?path=%2FcY1Lh6RUiPDhyEVPiSKveGPIlV8.jpg",
+    "tmdb_director": "Chung Chí Công",
+    "tmdb_duration": "137 phút",
+    "tmdb_country": "VN"
+  },
+  {
+    "id": "17264",
+    "name": "https://boxofficevietnam.com/movie/cu-nhay-ky-dieu/||Cú Nhảy Kỳ Diệu",
+    "SUM(earning)": "2922758225",
+    "SUM(tickets)": "25187",
+    "SUM(ss)": "885",
+    "tmdb_poster": "/api/image?path=%2F1A7WxXAYddDCrO9dTCEdSzQKU9d.jpg",
+    "tmdb_director": "Daniel Chong",
+    "tmdb_duration": "105 phút",
+    "tmdb_country": "US"
+  },
+  {
+    "id": "17294",
+    "name": "https://boxofficevietnam.com/movie/bau-vat-troi-cho/||Báu Vật Trời Cho",
+    "SUM(earning)": "1249138172",
+    "SUM(tickets)": "14064",
+    "SUM(ss)": "490",
+    "tmdb_poster": "/api/image?path=%2FmnOMG35LRwN9w0W1FD2MQI9X6zx.jpg",
+    "tmdb_director": "Lê Thanh Sơn",
+    "tmdb_duration": "124 phút",
+    "tmdb_country": "VN"
+  },
+  {
+    "id": "17476",
+    "name": "https://boxofficevietnam.com/movie/khong-con-chung-ta/||Không Còn Chúng Ta",
+    "SUM(earning)": "832661057",
+    "SUM(tickets)": "8111",
+    "SUM(ss)": "295",
+    "tmdb_poster": "/api/image?path=%2FlCXmNlHVdZEAhKV6a5GjUHubiGe.jpg",
+    "tmdb_director": "김도영",
+    "tmdb_duration": "115 phút",
+    "tmdb_country": "KR"
+  },
+  {
+    "id": "17272",
+    "name": "https://boxofficevietnam.com/movie/nha-minh-di-thoi/||Nhà Mình Đi Thôi",
+    "SUM(earning)": "755686397",
+    "SUM(tickets)": "9017",
+    "SUM(ss)": "345",
+    "tmdb_poster": "/api/image?path=%2F8OBHUPC8MLkuYAr39uzsBZa0LeC.jpg",
+    "tmdb_director": "Trần Đình Hiền",
+    "tmdb_duration": "115 phút",
+    "tmdb_country": "VN"
+  },
+  {
+    "id": "17355",
+    "name": "https://boxofficevietnam.com/movie/doi-gio-hu/||Đồi Gió Hú",
+    "SUM(earning)": "468443555",
+    "SUM(tickets)": "3432",
+    "SUM(ss)": "144",
+    "tmdb_poster": "/api/image?path=%2FhMcz9mWJU1bPOWsL6ShQaFLwhbv.jpg",
+    "tmdb_director": "Emerald Fennell",
+    "tmdb_duration": "136 phút",
+    "tmdb_country": "US, GB"
+  },
+  {
+    "id": "17413",
+    "name": "https://boxofficevietnam.com/movie/nha-ba-toi-mot-phong/||Nhà Ba Tôi Một Phòng",
+    "SUM(earning)": "357493157",
+    "SUM(tickets)": "4286",
+    "SUM(ss)": "205",
+    "tmdb_poster": "/api/image?path=%2FaPIQC6RoNpLpqY576CCwluTCaJ1.jpg",
+    "tmdb_director": "Trường Giang",
+    "tmdb_duration": "126 phút",
+    "tmdb_country": "VN"
+  },
+  {
+    "id": "17207",
+    "name": "https://boxofficevietnam.com/movie/mui-pho/||Mùi Phở",
+    "SUM(earning)": "280225635",
+    "SUM(tickets)": "3397",
+    "SUM(ss)": "74",
+    "tmdb_poster": "/api/image?path=%2Fs4VRZ7evHr0E0REWdqawStHPRjQ.jpg",
+    "tmdb_director": "Minh Beta",
+    "tmdb_duration": "111 phút",
+    "tmdb_country": "VN"
+  },
+  {
+    "id": "17430",
+    "name": "https://boxofficevietnam.com/movie/quoc-bao/||Quốc Bảo",
+    "SUM(earning)": "213009634",
+    "SUM(tickets)": "1900",
+    "SUM(ss)": "64",
+    "tmdb_poster": "/api/image?path=%2FbPuH9nB995PE3P9j4sTanWsxfUW.jpg",
+    "tmdb_director": "李相日",
+    "tmdb_duration": "174 phút",
+    "tmdb_country": "JP"
+  },
+  {
+    "id": "17466",
+    "name": "https://boxofficevietnam.com/movie/stray-kids-the-dominate-experience/||Stray Kids: The dominATE Experience",
+    "SUM(earning)": "168444958",
+    "SUM(tickets)": "838",
+    "SUM(ss)": "42",
+    "tmdb_poster": "/api/image?path=%2Fcx2dZzVe7HfEUEhQNTWhSmnwI21.jpg",
+    "tmdb_director": "Paul Dugdale",
+    "tmdb_duration": "146 phút",
+    "tmdb_country": "KR, US"
+  },
+  {
+    "id": "17478",
+    "name": "https://boxofficevietnam.com/movie/loi-nguyen-thu-vien-mikura-2/||Lời Nguyền Thư Viện Mikura",
+    "SUM(earning)": "79650846",
+    "SUM(tickets)": "865",
+    "SUM(ss)": "87",
+    "tmdb_poster": "/api/image?path=%2FlzAnNjN3rjMZItT2KV41GQsDyOP.jpg",
+    "tmdb_director": "福岡大生",
+    "tmdb_duration": "120 phút",
+    "tmdb_country": "JP"
+  },
+  {
+    "id": "-1",
+    "name": "TRỰC TIẾP LIÊN QUÂN MOBILE: ĐTDV MÙA XUÂN 2026 - FPT vs SGP",
+    "SUM(earning)": "78228000",
+    "SUM(tickets)": "492",
+    "SUM(ss)": "11"
+  },
+  {
+    "id": "17460",
+    "name": "https://boxofficevietnam.com/movie/khung-long-don-tet/||Khủng Long Đón Tết",
+    "SUM(earning)": "73881013",
+    "SUM(tickets)": "468",
+    "SUM(ss)": "34",
+    "tmdb_poster": "/api/image?path=%2FAfgdmE64GuHN1ujxKuTDanKja0o.jpg",
+    "tmdb_director": "Sam Wilson",
+    "tmdb_duration": "91 phút",
+    "tmdb_country": "Đang cập nhật"
+  },
+  {
+    "id": "17274",
+    "name": "https://boxofficevietnam.com/movie/tuyen-thu-de-mui-vi-chien-thang/||Tuyển Thủ Dê: Mùi Vị Chiến Thắng",
+    "SUM(earning)": "67224294",
+    "SUM(tickets)": "480",
+    "SUM(ss)": "36",
+    "tmdb_poster": "/api/image?path=%2FwZRJ3Q2XRJHov1SS80sTXbfjkz9.jpg",
+    "tmdb_director": "Tyree Dillihay",
+    "tmdb_duration": "100 phút",
+    "tmdb_country": "US"
+  },
+  {
+    "id": "17463",
+    "name": "https://boxofficevietnam.com/movie/biet-doi-thu-cung-cuoc-chien-tren-duong-ray/||Biệt Đội Thú Cưng: Cuộc Chiến Trên Đường Ray",
+    "SUM(earning)": "59850041",
+    "SUM(tickets)": "626",
+    "SUM(ss)": "20",
+    "tmdb_poster": "/api/image?path=%2FkGreWvuW4FlzWP4UQUyJ55N1zGK.jpg",
+    "tmdb_director": "Jean-Christian Tassy",
+    "tmdb_duration": "87 phút",
+    "tmdb_country": "FR, US"
+  },
+  {
+    "id": "17400",
+    "name": "https://boxofficevietnam.com/movie/tieu-yeu-quai-nui-lang-lang/||Tiểu Yêu Quái Núi Lãng Lãng",
+    "SUM(earning)": "50299654",
+    "SUM(tickets)": "452",
+    "SUM(ss)": "13",
+    "tmdb_poster": "/api/image?path=%2F5Xtwoju2GOlgXRkEtPO2BA5WNTw.jpg",
+    "tmdb_director": "於水",
+    "tmdb_duration": "118 phút",
+    "tmdb_country": "CN"
+  },
+  {
+    "id": "17404",
+    "name": "https://boxofficevietnam.com/movie/oan-thai-doi-me/||Kumanthong Đài Loan: Oán Thai Đòi Mẹ",
+    "SUM(earning)": "41261680",
+    "SUM(tickets)": "307",
+    "SUM(ss)": "8",
+    "tmdb_poster": "/api/image?path=%2F3epkiHj6FacptxIfRiDZFQXUyL7.jpg",
+    "tmdb_director": "解孟儒",
+    "tmdb_duration": "111 phút",
+    "tmdb_country": "TW"
+  },
+  {
+    "id": "17470",
+    "name": "https://boxofficevietnam.com/movie/chuye%cc%a3n-kinh-di%cc%a3-gioi-sieu-giau/||Chuyện Kinh Dị Giới Siêu Giàu",
+    "SUM(earning)": "17169860",
+    "SUM(tickets)": "177",
+    "SUM(ss)": "26",
+    "tmdb_poster": "/api/image?path=%2Ff0bnWrwAmx7su492TxIcpBmdfVv.jpg",
+    "tmdb_director": "Kimo Stamboel",
+    "tmdb_duration": "94 phút",
+    "tmdb_country": "ID"
+  },
+  {
+    "id": "14148",
+    "name": "https://boxofficevietnam.com/movie/avatar-3-lua-va-tro-tan/||Avatar 3: Lửa Và Tro Tàn",
+    "SUM(earning)": "11810638",
+    "SUM(tickets)": "86",
+    "SUM(ss)": "1",
+    "tmdb_poster": "/api/image?path=%2Fw6DBmG260sCHBQdGzkBIVn9gAQZ.jpg",
+    "tmdb_director": "James Cameron",
+    "tmdb_duration": "198 phút",
+    "tmdb_country": "US"
+  },
+  {
+    "id": "17061",
+    "name": "https://boxofficevietnam.com/movie/thanh-guom-diet-quy-vo-han-thanh/||Thanh Gươm Diệt Quỷ: Vô Hạn Thành",
+    "SUM(earning)": "10042500",
+    "SUM(tickets)": "44",
+    "SUM(ss)": "7",
+    "tmdb_poster": "/api/image?path=%2FnV99ACeAa8fFFso0tQZ3HktEf5X.jpg",
+    "tmdb_director": "外崎春雄",
+    "tmdb_duration": "155 phút",
+    "tmdb_country": "JP"
+  },
+  {
+    "id": "17461",
+    "name": "https://boxofficevietnam.com/movie/tam-tan-ky/||Tầm Tần Ký",
+    "SUM(earning)": "3193894",
+    "SUM(tickets)": "22",
+    "SUM(ss)": "2",
+    "tmdb_poster": "/api/image?path=%2F83vX28yiLBeogyHN1oSHs9IdI4r.jpg",
+    "tmdb_director": "吳炫輝",
+    "tmdb_duration": "107 phút",
+    "tmdb_country": "HK, CN"
+  },
+  {
+    "id": "17433",
+    "name": "https://boxofficevietnam.com/movie/tho%cc%89-ga-du-xuan-da%cc%a3i-nao-di%cc%a3a-da%cc%a3o/||Thỏ Gà Du Xuân: Đại Náo Địa Đạo",
+    "SUM(earning)": "2890000",
+    "SUM(tickets)": "32",
+    "SUM(ss)": "5",
+    "tmdb_poster": "/api/image?path=%2FcUCwWxHF1bRfqeY7beZfsvT7WBR.jpg",
+    "tmdb_director": "Benjamin Mousquet",
+    "tmdb_duration": "88 phút",
+    "tmdb_country": "BE, FR"
+  },
+  {
+    "id": "15439",
+    "name": "https://boxofficevietnam.com/movie/na-tra-ma-dong-giang-the%cc%82/||Na Tra: Ma Đồng Giáng Thế",
+    "SUM(earning)": "1200000",
+    "SUM(tickets)": "8",
+    "SUM(ss)": "6",
+    "tmdb_poster": "/api/image?path=%2FeV5v9z99Pe5EEaE08FnDMdMUx98.jpg",
+    "tmdb_director": "饺子",
+    "tmdb_duration": "109 phút",
+    "tmdb_country": "CN"
+  },
+  {
+    "id": "9366",
+    "name": "https://boxofficevietnam.com/movie/5-centimet-tren-giay/||5 Centimet Trên Giây",
+    "SUM(earning)": "315000",
+    "SUM(tickets)": "3",
+    "SUM(ss)": "3",
+    "tmdb_poster": "/api/image?path=%2F7NhKe7yaadEmS0w6LVQdBdTgeux.jpg",
+    "tmdb_director": "新海誠",
+    "tmdb_duration": "63 phút",
+    "tmdb_country": "JP"
+  },
+  {
+    "id": "17079",
+    "name": "https://boxofficevietnam.com/movie/f1/||F1",
+    "SUM(earning)": "227176",
+    "SUM(tickets)": "2",
+    "SUM(ss)": "1",
+    "tmdb_poster": "/api/image?path=%2F14qIfiKSoN9AYvpT9pSU5rieSE7.jpg",
+    "tmdb_director": "Joseph Kosinski",
+    "tmdb_duration": "156 phút",
+    "tmdb_country": "US"
+  },
+  {
+    "id": "17231",
+    "name": "https://boxofficevietnam.com/movie/quy-nhap-trang-2/||Quỷ Nhập Tràng 2",
+    "SUM(earning)": "0",
+    "SUM(tickets)": "0",
+    "SUM(ss)": "2"
+  },
+  {
+    "id": "17477",
+    "name": "https://boxofficevietnam.com/movie/project-y-gai-ngoan-doi-doi/||Project Y: Gái Ngoan Đổi Đời",
+    "SUM(earning)": "0",
+    "SUM(tickets)": "0",
+    "SUM(ss)": "8",
+    "tmdb_poster": "/api/image?path=%2FqOK1hatC0iY0GjFIBZzTtWwpvAI.jpg",
+    "tmdb_director": "이환",
+    "tmdb_duration": "109 phút",
+    "tmdb_country": "KR"
+  }
+]

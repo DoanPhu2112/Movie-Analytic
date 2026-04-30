@@ -2,29 +2,43 @@ package com.personal.webscrape.repository;
 
 import com.personal.webscrape.model.Movie;
 import lombok.RequiredArgsConstructor;
-import org.springframework.data.mongodb.core.MongoTemplate;
-import org.springframework.data.mongodb.core.query.Criteria;
-import org.springframework.data.mongodb.core.query.Query;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
 import java.util.Optional;
+import java.util.UUID;
 
 @Repository
 @RequiredArgsConstructor
-public class MovieRepositoryImpl {
-    private final MongoTemplate mongoTemplate;
+public class MovieRepositoryImpl implements MovieRepository {
+    private final MovieMongoRepository movieMongoRepository;
 
+    @Override
     public Optional<Movie> findBySlug(String slug) {
-        Query query = Query.query(Criteria.where("slug").is(slug));
-        return Optional.ofNullable(mongoTemplate.findOne(query, Movie.class));
+        return movieMongoRepository.findBySlug(slug);
     }
 
+    @Override
     public Movie save(Movie movie) {
-        return mongoTemplate.save(movie);
+        // ensure id is set if missing
+        if (movie.getId() == null) {
+            movie.setId(UUID.randomUUID());
+        }
+        return movieMongoRepository.save(movie);
     }
 
+    @Override
     public List<Movie> findAll() {
-        return mongoTemplate.findAll(Movie.class);
+        return movieMongoRepository.findAll();
+    }
+
+    @Override
+    public Movie findById(UUID id) {
+        return movieMongoRepository.findById(id).orElseThrow(() -> new RuntimeException("Movie not found with id: " + id));
+    }
+
+    @Override
+    public List<Movie> findByIds(List<UUID> ids) {
+        return movieMongoRepository.findAllById(ids);
     }
 }

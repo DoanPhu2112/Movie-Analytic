@@ -1,7 +1,9 @@
 package com.personal.webscrape.model;
 
 import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 import org.springframework.data.annotation.CreatedDate;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.annotation.LastModifiedDate;
@@ -14,6 +16,9 @@ import java.util.UUID;
 
 @Document(collection = "movies")
 @Data
+@Builder
+@AllArgsConstructor
+@NoArgsConstructor
 public class Movie {
     @Id
     private UUID id;
@@ -23,6 +28,25 @@ public class Movie {
 
     @Field("title")
     private String title;
+
+    @Indexed
+    @Field("external_id")
+    private String externalId;
+
+    @Field("source_url")
+    private String sourceUrl;
+
+    @Field("poster_url")
+    private String posterUrl;
+
+    @Field("director")
+    private String director;
+
+    @Field("country")
+    private String country;
+
+    @Field("duration_minutes")
+    private Integer durationMinutes;
 
     @CreatedDate
     @Field("created_at")

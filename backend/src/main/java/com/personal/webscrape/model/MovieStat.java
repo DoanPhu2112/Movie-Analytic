@@ -1,6 +1,7 @@
 package com.personal.webscrape.model;
 
 
+import lombok.Builder;
 import lombok.Data;
 import org.bson.types.ObjectId;
 import org.springframework.data.annotation.Id;
@@ -11,14 +12,19 @@ import java.time.Instant;
 import java.time.LocalDate;
 import java.util.UUID;
 
-@Document(collection = "movie_daily_stats")
+@Document(collection = "movie_stats")
 @Data
-public class MovieDailyStat {
+@Builder
+public class MovieStat {
     @Id
     private ObjectId id;
 
-    @Field("movie_id")
     private UUID movieId;
+
+    private String url;
+
+    @Field("title")
+    private String title;
 
     @Field("date")
     private LocalDate date;
