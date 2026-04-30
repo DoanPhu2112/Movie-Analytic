@@ -3,6 +3,8 @@ package com.personal.webscrape.service;
 import com.personal.webscrape.dto.MovieAnalyticsSummaryDTO;
 import com.personal.webscrape.dto.MovieRankingDTO;
 import com.personal.webscrape.dto.MovieStatResponseDTO;
+import com.personal.webscrape.dto.MovieTimelineDTO;
+import com.personal.webscrape.dto.MovieTimelinePointDTO;
 import com.personal.webscrape.model.Movie;
 import com.personal.webscrape.model.MovieStat;
 import com.personal.webscrape.repository.MovieRepository;
@@ -90,6 +92,40 @@ public class MovieDailyStatServiceImpl implements MovieDailyStatService {
         return rankings;
     }
 
+    @Override
+    public MovieTimelineDTO getMovieTimeline(UUID movieId, LocalDate from, LocalDate to) {
+        Movie movie = movieRepository.findById(movieId);
+        List<MovieTimelinePointDTO> points = movieStatRepository.findByMovieIdAndDateBetween(movieId, from, to)
+                .stream()
+                .collect(Collectors.groupingBy(MovieStat::getDate))
+                .entrySet()
+                .stream()
+                .sorted(Map.Entry.comparingByKey())
+                .map(entry -> toTimelinePoint(entry.getKey(), entry.getValue()))
+                .toList();
+
+        long totalRevenue = points.stream().mapToLong(point -> nullToZero(point.getRevenue())).sum();
+        int totalTickets = points.stream().mapToInt(point -> nullToZero(point.getTicketCount())).sum();
+        int totalShowtimes = points.stream().mapToInt(point -> nullToZero(point.getShowtimeCount())).sum();
+
+        return MovieTimelineDTO.builder()
+                .movieId(movieId)
+                .title(movie.getTitle())
+                .posterUrl(movie.getPosterUrl())
+                .director(movie.getDirector())
+                .country(movie.getCountry())
+                .durationMinutes(movie.getDurationMinutes())
+                .from(from)
+                .to(to)
+                .totalRevenue(totalRevenue)
+                .totalTickets(totalTickets)
+                .totalShowtimes(totalShowtimes)
+                .revenuePerShowtime(safeDivide(totalRevenue, totalShowtimes))
+                .ticketsPerShowtime(safeDivide(totalTickets, totalShowtimes))
+                .points(points)
+                .build();
+    }
+
     private List<MovieRankingDTO> buildRankings(LocalDate from, LocalDate to) {
         List<MovieStat> stats = movieStatRepository.findByDateBetween(from, to);
         Map<UUID, Movie> moviesById = fetchMoviesById(stats);
@@ -139,6 +175,21 @@ public class MovieDailyStatServiceImpl implements MovieDailyStatService {
         return movieRepository.findByIds(movieIds)
                 .stream()
                 .collect(Collectors.toMap(Movie::getId, Function.identity()));
+    }
+
+    private MovieTimelinePointDTO toTimelinePoint(LocalDate date, List<MovieStat> stats) {
+        long revenue = stats.stream().mapToLong(stat -> nullToZero(stat.getRevenue())).sum();
+        int ticketCount = stats.stream().mapToInt(stat -> nullToZero(stat.getTicketCount())).sum();
+        int showtimeCount = stats.stream().mapToInt(stat -> nullToZero(stat.getShowtimeCount())).sum();
+
+        return MovieTimelinePointDTO.builder()
+                .date(date)
+                .revenue(revenue)
+                .ticketCount(ticketCount)
+                .showtimeCount(showtimeCount)
+                .revenuePerShowtime(safeDivide(revenue, showtimeCount))
+                .ticketsPerShowtime(safeDivide(ticketCount, showtimeCount))
+                .build();
     }
 
     private Comparator<MovieRankingDTO> rankingComparator(String metric) {

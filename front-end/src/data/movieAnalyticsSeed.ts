@@ -12,6 +12,7 @@ export interface MovieAnalyticsSeed {
   posterUrl: string
   dailyRevenue: number[]
   dailyTickets: number[]
+  dailyShowtimes: number[]
 }
 
 export type SeedScenario = 'current-month' | 'last-6-months' | 'last-12-months' | 'specific-month'
@@ -32,6 +33,7 @@ const baseMovies: MovieAnalyticsSeed[] = [
     posterUrl: '/api/image?path=%2F1c5XWuA9ETEUZcMAF1ngk0kBNEh.jpg',
     dailyRevenue: [580, 720, 940, 1160, 1500, 1840, 1980],
     dailyTickets: [6100, 7200, 9300, 11200, 14600, 18100, 19371],
+    dailyShowtimes: [150, 190, 240, 310, 390, 480, 546],
   },
   {
     id: '17038',
@@ -47,6 +49,7 @@ const baseMovies: MovieAnalyticsSeed[] = [
     posterUrl: '/api/image?path=%2FhXCZxaBPicsJ18So96pqJgM34wN.jpg',
     dailyRevenue: [740, 820, 970, 1110, 1330, 1430, 1574],
     dailyTickets: [7800, 8500, 10200, 11600, 13700, 14800, 15556],
+    dailyShowtimes: [260, 310, 360, 420, 500, 580, 626],
   },
   {
     id: '17102',
@@ -62,6 +65,7 @@ const baseMovies: MovieAnalyticsSeed[] = [
     posterUrl: '/api/image?path=%2Flatmat9.jpg',
     dailyRevenue: [280, 430, 620, 840, 1120, 1460, 1568],
     dailyTickets: [2900, 4300, 6300, 8600, 11300, 14800, 15240],
+    dailyShowtimes: [90, 130, 190, 250, 310, 350, 358],
   },
   {
     id: '17091',
@@ -77,6 +81,7 @@ const baseMovies: MovieAnalyticsSeed[] = [
     posterUrl: '/api/image?path=%2Fcitysleep.jpg',
     dailyRevenue: [520, 610, 690, 710, 760, 790, 807],
     dailyTickets: [4300, 5000, 5700, 6100, 6600, 7100, 7510],
+    dailyShowtimes: [130, 140, 145, 150, 150, 150, 187],
   },
   {
     id: '17115',
@@ -92,6 +97,7 @@ const baseMovies: MovieAnalyticsSeed[] = [
     posterUrl: '/api/image?path=%2Fredtide.jpg',
     dailyRevenue: [250, 380, 520, 660, 740, 810, 865],
     dailyTickets: [2100, 3100, 4300, 5500, 6100, 6700, 7220],
+    dailyShowtimes: [70, 95, 120, 140, 130, 130, 145],
   },
   {
     id: '17144',
@@ -107,6 +113,7 @@ const baseMovies: MovieAnalyticsSeed[] = [
     posterUrl: '/api/image?path=%2Fsunless.jpg',
     dailyRevenue: [610, 570, 520, 460, 390, 310, 258],
     dailyTickets: [7200, 6800, 6100, 5400, 4600, 3700, 3070],
+    dailyShowtimes: [210, 200, 185, 170, 155, 145, 155],
   },
   {
     id: '17171',
@@ -122,6 +129,7 @@ const baseMovies: MovieAnalyticsSeed[] = [
     posterUrl: '/api/image?path=%2Flastsignal.jpg',
     dailyRevenue: [210, 260, 330, 410, 490, 530, 554],
     dailyTickets: [1800, 2200, 2700, 3400, 4100, 4500, 4540],
+    dailyShowtimes: [55, 70, 80, 90, 100, 105, 112],
   },
   {
     id: '17188',
@@ -137,6 +145,7 @@ const baseMovies: MovieAnalyticsSeed[] = [
     posterUrl: '/api/image?path=%2Fmountainrain.jpg',
     dailyRevenue: [130, 180, 230, 290, 360, 410, 464],
     dailyTickets: [1900, 2500, 3200, 4000, 5100, 5900, 6310],
+    dailyShowtimes: [90, 110, 130, 150, 160, 165, 175],
   },
 ]
 
@@ -206,6 +215,7 @@ export function getMovieAnalyticsSeed(scenario: SeedScenario): MovieAnalyticsSee
       growthPercent: settings.growth,
       dailyRevenue: settings.trend.map(point => Math.round((revenue / 1_000_000) * point)),
       dailyTickets: settings.trend.map(point => Math.round(ticketCount * point)),
+      dailyShowtimes: settings.trend.map(point => Math.round(showtimeCount * point)),
     }
   })
 }

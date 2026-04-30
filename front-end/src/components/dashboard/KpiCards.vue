@@ -22,6 +22,7 @@ const emptyMovie: MovieAnalyticsSeed = {
   posterUrl: '',
   dailyRevenue: [],
   dailyTickets: [],
+  dailyShowtimes: [],
 }
 
 const totalRevenue = computed(() => props.movies.reduce((sum, movie) => sum + movie.revenue, 0))
